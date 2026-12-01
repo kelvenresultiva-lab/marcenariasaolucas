@@ -443,19 +443,27 @@ html body .sl-amb{margin-top:-2px;position:relative;z-index:3}
 }
 </style>
 <style id="sl-dep-css">
-.sl-dep{width:100%;max-width:1100px;margin:34px auto 30px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;font-family:Montserrat,sans-serif;text-align:left}
-.sl-dep-card{position:relative;margin:0;padding:28px 26px 26px;border-radius:18px;background:#fff;border:1px solid #e4e4e4;display:flex;flex-direction:column;text-decoration:none;overflow:hidden}
+.sl-dep{width:100vw;margin:34px 0 26px calc(50% - 50vw);overflow:hidden;font-family:Montserrat,sans-serif;text-align:left;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 4%,#000 96%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 4%,#000 96%,transparent 100%)}
+.sl-dep-trilha{display:flex;gap:20px;width:max-content;padding:4px 0;animation:sl-dep-rola 70s linear infinite}
+.sl-dep:hover .sl-dep-trilha{animation-play-state:paused}
+@keyframes sl-dep-rola{to{transform:translateX(calc(-50% - 10px))}}
+@media (prefers-reduced-motion:reduce){.sl-dep{overflow-x:auto}.sl-dep-trilha{animation:none}}
+.sl-dep-card{position:relative;flex:0 0 320px;margin:0;padding:28px 26px 26px;border-radius:18px;background:#fff;border:1px solid #e4e4e4;display:flex;flex-direction:column;overflow:hidden}
 .sl-dep-card::after{content:"”";position:absolute;right:20px;bottom:-34px;font-family:Georgia,serif;font-size:120px;line-height:1;color:#ececec;pointer-events:none}
-.sl-dep-topo{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px}
+.sl-dep-topo{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
 .sl-dep-topo strong{font-size:18px;font-weight:600;color:#001d2e;letter-spacing:.01em}
 .sl-dep-est{color:#d9b47c;font-size:15px;letter-spacing:1px;white-space:nowrap}
-.sl-dep-card blockquote{margin:0 0 26px;padding:0;border:0;font-size:15.5px;line-height:1.6;color:#001d2e;font-style:normal;letter-spacing:.01em;flex:1}
-.sl-dep-card figcaption{position:relative;z-index:1;font-size:14.5px;font-weight:600;font-style:italic;color:#001d2e}
-.sl-dep-nota figcaption{color:#8e1f27}
-.sl-dep-nota:hover{border-color:#d9b47c}
-@media (max-width:900px){
-  .sl-dep{grid-template-columns:1fr;gap:14px;margin:26px auto 24px}
-  .sl-dep-card{padding:24px 22px}
+.sl-dep-card blockquote{margin:0 0 24px;padding:0;border:0;font-size:15px;line-height:1.6;color:#001d2e;font-style:normal;letter-spacing:.01em;flex:1}
+.sl-dep-card figcaption{position:relative;z-index:1;font-size:14px;font-weight:600;font-style:italic;color:#001d2e}
+.sl-dep-google{display:inline-block;margin:0 auto 26px;font-family:Montserrat,sans-serif;font-size:13.5px;color:#5e524d;text-decoration:none}
+.sl-dep-google b{font-size:15px;color:#001d2e}
+.sl-dep-google u{color:#8e1f27;font-weight:600}
+@media (max-width:767px){
+  .sl-dep{margin:26px 0 20px calc(50% - 50vw)}
+  .sl-dep-trilha{gap:14px;animation-duration:55s}
+  @keyframes sl-dep-rola{to{transform:translateX(calc(-50% - 7px))}}
+  .sl-dep-card{flex-basis:270px;padding:24px 22px}
 }
 </style>
 </head>
@@ -1132,24 +1140,101 @@ body{padding-top:84px!important}
 					<h2 class="elementor-heading-title elementor-size-default">Quem compra na São Lucas, <span class="degrade">recomenda</span></h2>				</div>
 				
 				
-<div class="sl-dep">
-  
-  <figure class="sl-dep-card">
-    <div class="sl-dep-topo"><strong>Everaldo N.</strong><span class="sl-dep-est" aria-label="5 de 5 estrelas">★★★★★</span></div>
-    <blockquote>"Já compro a mais de dez anos nesta loja. Fazem móveis com excelente qualidade e preço justo. Atendimento com excelência e cordialidade."</blockquote>
-    <figcaption>Avaliação no Google, há 1 ano</figcaption>
-  </figure>
-  <figure class="sl-dep-card">
-    <div class="sl-dep-topo"><strong>Sabrina M.</strong><span class="sl-dep-est" aria-label="5 de 5 estrelas">★★★★★</span></div>
-    <blockquote>"Gostei muito do atendimento, os vendedores são muito atenciosos e simpaticos. Os produtos são incríveis de ótima qualidade e com o acabamento impecável. São várias opções de móveis, recomendo demais."</blockquote>
-    <figcaption>Avaliação no Google, há 2 anos</figcaption>
-  </figure>
-  <a class="sl-dep-card sl-dep-nota" href="https://www.google.com/maps/place/Marcenaria+S%C3%A3o+Lucas/@-19.9117553,-44.0782951,17z/data=!3m1!4b1!4m6!3m5!1s0xa695c2a949ed67:0x647cec535ab4c46b!8m2!3d-19.9117553!4d-44.0782951!16s%2Fg%2F11s78f795j" target="_blank" rel="noopener">
-    <div class="sl-dep-topo"><strong>Nota 4,7 no Google</strong><span class="sl-dep-est" aria-label="5 de 5 estrelas">★★★★★</span></div>
-    <blockquote>São 20 avaliações de clientes no Google, 18 delas com 5 estrelas. Confira todas no nosso perfil.</blockquote>
-    <figcaption>Ver avaliações no Google →</figcaption>
-  </a>
-</div><div class="elementor-element elementor-element-4cad72be elementor-align-center elementor-widget elementor-widget-button" data-id="4cad72be" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
+<div class="sl-dep" aria-label="Avaliações de clientes no Google">
+  <div class="sl-dep-trilha">
+    <figure class="sl-dep-card">
+      <div class="sl-dep-topo"><strong>Everaldo N.</strong><span class="sl-dep-est" aria-label="5 de 5 estrelas">★★★★★</span></div>
+      <blockquote>"Já compro a mais de dez anos nesta loja. Fazem móveis com excelente qualidade e preço justo. Atendimento com excelência e cordialidade."</blockquote>
+      <figcaption>Avaliação no Google, há 1 ano</figcaption>
+    </figure>
+    <figure class="sl-dep-card">
+      <div class="sl-dep-topo"><strong>Sabrina M.</strong><span class="sl-dep-est" aria-label="5 de 5 estrelas">★★★★★</span></div>
+      <blockquote>"Gostei muito do atendimento, os vendedores são muito atenciosos e simpaticos. Os produtos são incríveis de ótima qualidade e com o acabamento impecável. São várias opções de móveis, recomendo demais."</blockquote>
+      <figcaption>Avaliação no Google, há 2 anos</figcaption>
+    </figure>
+    <figure class="sl-dep-card">
+      <div class="sl-dep-topo"><strong>Oswaldo A.</strong><span class="sl-dep-est" aria-label="5 de 5 estrelas">★★★★★</span></div>
+      <blockquote>"Os móveis da minha casa são de grande maioria dessa empresa, e eles são os que permanecem intactos por mais tempo. Material bom, atendimento bom"</blockquote>
+      <figcaption>Avaliação no Google, há 2 anos</figcaption>
+    </figure>
+    <figure class="sl-dep-card">
+      <div class="sl-dep-topo"><strong>Rodrigo R.</strong><span class="sl-dep-est" aria-label="5 de 5 estrelas">★★★★★</span></div>
+      <blockquote>"Ótimo atendimento , móveis da melhor qualidade , preços bons e compromisso e cuidado para entregar aquilo que é pedido ."</blockquote>
+      <figcaption>Avaliação no Google, há 2 anos</figcaption>
+    </figure>
+    <figure class="sl-dep-card">
+      <div class="sl-dep-topo"><strong>Thais M.</strong><span class="sl-dep-est" aria-label="5 de 5 estrelas">★★★★★</span></div>
+      <blockquote>"Móveis de qualidade!! Compram!<br>Atendente Mateus atencioso e muito hospitaleiro. Simplesmente adorei!"</blockquote>
+      <figcaption>Avaliação no Google, há 2 anos</figcaption>
+    </figure>
+    <figure class="sl-dep-card">
+      <div class="sl-dep-topo"><strong>Clara C.</strong><span class="sl-dep-est" aria-label="5 de 5 estrelas">★★★★★</span></div>
+      <blockquote>"Móveis maravilhosos, super recomendo , tenho diversos móveis da loja."</blockquote>
+      <figcaption>Avaliação no Google, há 1 mês</figcaption>
+    </figure>
+    <figure class="sl-dep-card">
+      <div class="sl-dep-topo"><strong>Matheus O.</strong><span class="sl-dep-est" aria-label="5 de 5 estrelas">★★★★★</span></div>
+      <blockquote>"Local bem organizado e vendedores muito simpáticos<br>Preços condizente com a qualidade do produto (ótima)"</blockquote>
+      <figcaption>Avaliação no Google, há 2 anos</figcaption>
+    </figure>
+    <figure class="sl-dep-card">
+      <div class="sl-dep-topo"><strong>Laisa S.</strong><span class="sl-dep-est" aria-label="5 de 5 estrelas">★★★★★</span></div>
+      <blockquote>"Excelência no atendimento e na qualidade dos produtos! Recomendo!"</blockquote>
+      <figcaption>Avaliação no Google, há 1 ano</figcaption>
+    </figure>
+    <figure class="sl-dep-card">
+      <div class="sl-dep-topo"><strong>João Vitor V.</strong><span class="sl-dep-est" aria-label="5 de 5 estrelas">★★★★★</span></div>
+      <blockquote>"Custo beneficio excelente e ótimo atendimento 🙂"</blockquote>
+      <figcaption>Avaliação no Google, há 2 anos</figcaption>
+    </figure>
+    <figure class="sl-dep-card" aria-hidden="true">
+      <div class="sl-dep-topo"><strong>Everaldo N.</strong><span class="sl-dep-est" aria-label="5 de 5 estrelas">★★★★★</span></div>
+      <blockquote>"Já compro a mais de dez anos nesta loja. Fazem móveis com excelente qualidade e preço justo. Atendimento com excelência e cordialidade."</blockquote>
+      <figcaption>Avaliação no Google, há 1 ano</figcaption>
+    </figure>
+    <figure class="sl-dep-card" aria-hidden="true">
+      <div class="sl-dep-topo"><strong>Sabrina M.</strong><span class="sl-dep-est" aria-label="5 de 5 estrelas">★★★★★</span></div>
+      <blockquote>"Gostei muito do atendimento, os vendedores são muito atenciosos e simpaticos. Os produtos são incríveis de ótima qualidade e com o acabamento impecável. São várias opções de móveis, recomendo demais."</blockquote>
+      <figcaption>Avaliação no Google, há 2 anos</figcaption>
+    </figure>
+    <figure class="sl-dep-card" aria-hidden="true">
+      <div class="sl-dep-topo"><strong>Oswaldo A.</strong><span class="sl-dep-est" aria-label="5 de 5 estrelas">★★★★★</span></div>
+      <blockquote>"Os móveis da minha casa são de grande maioria dessa empresa, e eles são os que permanecem intactos por mais tempo. Material bom, atendimento bom"</blockquote>
+      <figcaption>Avaliação no Google, há 2 anos</figcaption>
+    </figure>
+    <figure class="sl-dep-card" aria-hidden="true">
+      <div class="sl-dep-topo"><strong>Rodrigo R.</strong><span class="sl-dep-est" aria-label="5 de 5 estrelas">★★★★★</span></div>
+      <blockquote>"Ótimo atendimento , móveis da melhor qualidade , preços bons e compromisso e cuidado para entregar aquilo que é pedido ."</blockquote>
+      <figcaption>Avaliação no Google, há 2 anos</figcaption>
+    </figure>
+    <figure class="sl-dep-card" aria-hidden="true">
+      <div class="sl-dep-topo"><strong>Thais M.</strong><span class="sl-dep-est" aria-label="5 de 5 estrelas">★★★★★</span></div>
+      <blockquote>"Móveis de qualidade!! Compram!<br>Atendente Mateus atencioso e muito hospitaleiro. Simplesmente adorei!"</blockquote>
+      <figcaption>Avaliação no Google, há 2 anos</figcaption>
+    </figure>
+    <figure class="sl-dep-card" aria-hidden="true">
+      <div class="sl-dep-topo"><strong>Clara C.</strong><span class="sl-dep-est" aria-label="5 de 5 estrelas">★★★★★</span></div>
+      <blockquote>"Móveis maravilhosos, super recomendo , tenho diversos móveis da loja."</blockquote>
+      <figcaption>Avaliação no Google, há 1 mês</figcaption>
+    </figure>
+    <figure class="sl-dep-card" aria-hidden="true">
+      <div class="sl-dep-topo"><strong>Matheus O.</strong><span class="sl-dep-est" aria-label="5 de 5 estrelas">★★★★★</span></div>
+      <blockquote>"Local bem organizado e vendedores muito simpáticos<br>Preços condizente com a qualidade do produto (ótima)"</blockquote>
+      <figcaption>Avaliação no Google, há 2 anos</figcaption>
+    </figure>
+    <figure class="sl-dep-card" aria-hidden="true">
+      <div class="sl-dep-topo"><strong>Laisa S.</strong><span class="sl-dep-est" aria-label="5 de 5 estrelas">★★★★★</span></div>
+      <blockquote>"Excelência no atendimento e na qualidade dos produtos! Recomendo!"</blockquote>
+      <figcaption>Avaliação no Google, há 1 ano</figcaption>
+    </figure>
+    <figure class="sl-dep-card" aria-hidden="true">
+      <div class="sl-dep-topo"><strong>João Vitor V.</strong><span class="sl-dep-est" aria-label="5 de 5 estrelas">★★★★★</span></div>
+      <blockquote>"Custo beneficio excelente e ótimo atendimento 🙂"</blockquote>
+      <figcaption>Avaliação no Google, há 2 anos</figcaption>
+    </figure>
+  </div>
+</div>
+<a class="sl-dep-google" href="https://www.google.com/maps/place/Marcenaria+S%C3%A3o+Lucas/@-19.9117553,-44.0782951,17z/data=!3m1!4b1!4m6!3m5!1s0xa695c2a949ed67:0x647cec535ab4c46b!8m2!3d-19.9117553!4d-44.0782951!16s%2Fg%2F11s78f795j" target="_blank" rel="noopener"><b>4,7</b> ★★★★★ · 20 avaliações no Google · <u>ver todas</u></a><div class="elementor-element elementor-element-4cad72be elementor-align-center elementor-widget elementor-widget-button" data-id="4cad72be" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
 										<a class="elementor-button elementor-size-sm" role="button" href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener">
 						<span class="elementor-button-content-wrapper">
 						<span class="elementor-button-icon">
