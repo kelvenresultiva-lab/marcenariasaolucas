@@ -55,3 +55,30 @@
   }, { rootMargin: '-45% 0px -50% 0px' });
   Object.keys(links).forEach(function (id) { var s = document.getElementById(id); if (s) obs.observe(s); });
 })();
+
+// Destaques: setas do carrossel e botão de favoritar.
+(function () {
+  var trilha = document.querySelector('.sl-dq-trilha');
+  if (!trilha) return;
+  var setas = document.querySelectorAll('.sl-dq-nav');
+  function passo() {
+    var card = trilha.querySelector('.sl-dq-card');
+    var gap = parseFloat(getComputedStyle(trilha).columnGap) || 14;
+    return card ? (card.offsetWidth + gap) * Math.max(1, Math.floor(trilha.clientWidth / (card.offsetWidth + gap)) - 1) : 300;
+  }
+  function atualizar() {
+    var max = trilha.scrollWidth - trilha.clientWidth - 2;
+    setas.forEach(function (b) {
+      b.disabled = b.getAttribute('data-dir') === '-1' ? trilha.scrollLeft <= 2 : trilha.scrollLeft >= max;
+    });
+  }
+  setas.forEach(function (b) {
+    b.addEventListener('click', function () { trilha.scrollBy({ left: passo() * Number(b.getAttribute('data-dir')), behavior: 'smooth' }); });
+  });
+  trilha.addEventListener('scroll', atualizar, { passive: true });
+  window.addEventListener('resize', atualizar);
+  atualizar();
+  document.querySelectorAll('.sl-dq-fav').forEach(function (b) {
+    b.addEventListener('click', function () { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true'); });
+  });
+})();

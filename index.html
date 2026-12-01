@@ -239,6 +239,48 @@ html body .sl-header:has(.sl-nav.sl-aberto){background:#3a0a0e}
 /* a seção seguinte tinha sido puxada para cima por causa da faixa de logos; com o mosaico não precisa */
 html body .elementor-element.elementor-element-4536a33c{margin-top:0!important}
 </style>
+<style id="sl-dq-css">
+.sl-dq{background:#f4f2ef;padding:70px 0 90px;font-family:Montserrat,sans-serif;overflow:hidden}
+.sl-dq-topo{max-width:1180px;margin:0 auto 40px;padding:0 4vw;display:flex;align-items:flex-end;justify-content:space-between;gap:32px}
+.sl-dq h2{margin:0;font-family:"Royal Castle",Georgia,serif;font-weight:400;text-transform:none;color:#2a080b;font-size:clamp(32px,3.6vw,52px);line-height:1.08}
+.sl-dq h2 em{font-family:Georgia,"Times New Roman",serif;font-style:italic;color:#9a7444}
+.sl-dq-ctrl{display:flex;align-items:center;gap:10px;flex-shrink:0;margin-bottom:6px}
+.sl-dq-todos{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border:1.5px solid #3a0a0e;border-radius:999px;color:#2a080b;text-decoration:none;font-size:13px;font-weight:600;transition:background .2s,color .2s}
+.sl-dq-todos svg{width:15px;height:15px}
+.sl-dq-todos:hover{background:#3a0a0e;color:#fff}
+.sl-dq-nav{width:42px;height:42px;border-radius:50%;border:1px solid rgba(42,8,11,.18);background:#fff;color:#2a080b;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .2s,color .2s,opacity .2s}
+.sl-dq-nav svg{width:18px;height:18px}
+.sl-dq-nav:hover{background:#3a0a0e;color:#fff}
+.sl-dq-nav:disabled{opacity:.35;cursor:default;background:#fff;color:#2a080b}
+.sl-dq-trilha{--lado:max(4vw,calc((100vw - 1180px) / 2 + 4vw));display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;
+  padding:4px var(--lado) 10px;scroll-padding:0 var(--lado);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.sl-dq-trilha::-webkit-scrollbar{display:none}
+.sl-dq-trilha:focus-visible{outline:2px solid #c9a46a;outline-offset:-2px}
+.sl-dq-card{position:relative;flex:0 0 274px;height:390px;border-radius:22px;overflow:hidden;scroll-snap-align:start;background:#2a080b;isolation:isolate}
+.sl-dq-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.sl-dq-card:hover img{transform:scale(1.05)}
+.sl-dq-card::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(0deg,rgba(18,4,6,.92) 0%,rgba(18,4,6,.55) 38%,rgba(18,4,6,0) 62%)}
+.sl-dq-fav{position:absolute;z-index:2;top:12px;right:12px;width:32px;height:32px;border-radius:50%;border:1px solid rgba(255,255,255,.55);background:rgba(255,255,255,.18);
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.sl-dq-fav svg{width:15px;height:15px}
+.sl-dq-fav[aria-pressed="true"]{background:#fff;color:#8e1f27}
+.sl-dq-fav[aria-pressed="true"] path{fill:currentColor}
+.sl-dq-info{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:16px;color:#fff}
+.sl-dq-info h3{margin:0 0 9px;font-family:Montserrat,sans-serif;font-size:16.5px;font-weight:600;line-height:1.25;color:#fff;text-transform:none}
+.sl-dq-linha{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0 0 8px}.sl-dq-linha > *{white-space:nowrap}
+.sl-dq-pill{padding:4px 10px;border:1px solid rgba(255,255,255,.5);border-radius:999px;font-size:11px;color:rgba(255,255,255,.9)}
+.sl-dq-linha strong{font-size:13.5px;font-weight:700;color:#e2c08f}
+.sl-dq-desc{margin:0 0 14px;font-size:12px;line-height:1.45;color:rgba(255,255,255,.72)}
+.sl-dq-btn{display:block;text-align:center;padding:10px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.12);
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:#fff;text-decoration:none;font-size:13px;font-weight:600;transition:background .2s,color .2s}
+.sl-dq-btn:hover{background:#fff;color:#2a080b}
+@media (max-width:767px){
+  .sl-dq{padding:50px 0 64px}
+  .sl-dq-topo{flex-direction:column;align-items:flex-start;gap:20px;padding:0 18px;margin-bottom:26px}
+  .sl-dq-trilha{--lado:18px;gap:10px}
+  .sl-dq-card{flex-basis:248px;height:360px}
+}
+</style>
 </head>
 <body class="home wp-singular page-template page-template-elementor_canvas page page-id-4041 wp-embed-responsive wp-theme-hello-elementor hello-elementor-default elementor-default elementor-template-canvas elementor-kit-8 elementor-page elementor-page-4041">
 <header class="sl-header" id="sl-header">
@@ -440,6 +482,91 @@ body{padding-top:84px!important}
       <span class="sl-amb-rotulo">Sofás e poltronas</span>
     </a>
     </div>
+  </div>
+</section>
+<section class="sl-dq" id="destaques" aria-labelledby="sl-dq-titulo">
+  <div class="sl-dq-topo">
+    <div>
+      <p class="sl-amb-olho"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3h3v14h11v3H5z" opacity=".35"></path><path fill="currentColor" d="M9 3h3v11h7v3H9z"></path></svg>Móveis em destaque</p>
+      <h2 id="sl-dq-titulo">Selecionados <em>a dedo,</em><br>prontos para você.</h2>
+    </div>
+    <div class="sl-dq-ctrl">
+      <a class="sl-dq-todos" href="https://www.instagram.com/marcenariasaolucas/" target="_blank" rel="noopener">Ver todos <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+      <button class="sl-dq-nav" type="button" data-dir="-1" aria-label="Anteriores"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+      <button class="sl-dq-nav" type="button" data-dir="1" aria-label="Próximos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+    </div>
+  </div>
+  <div class="sl-dq-trilha" tabindex="0" aria-label="Móveis em destaque (role para os lados)">
+      <article class="sl-dq-card">
+        <img src="img/post05.jpg" alt="Mesa orgânica de madeira maciça" loading="lazy" style="object-position:50% 60%">
+        <button class="sl-dq-fav" type="button" aria-pressed="false" aria-label="Favoritar Mesa orgânica de madeira maciça"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></svg></button>
+        <div class="sl-dq-info">
+          <h3>Mesa orgânica de madeira maciça</h3>
+          <p class="sl-dq-linha"><span class="sl-dq-pill">Sala de jantar</span><strong>Preço sob consulta</strong></p>
+          <p class="sl-dq-desc">Tampo com borda natural e cadeiras estofadas</p>
+          <a class="sl-dq-btn" href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%3A%20Mesa%20org%C3%A2nica%20de%20madeira%20maci%C3%A7a." target="_blank" rel="noopener">Pedir orçamento</a>
+        </div>
+      </article>
+      <article class="sl-dq-card">
+        <img src="img/post01.jpg" alt="Conjunto de jantar clássico" loading="lazy" style="object-position:50% 55%">
+        <button class="sl-dq-fav" type="button" aria-pressed="false" aria-label="Favoritar Conjunto de jantar clássico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></svg></button>
+        <div class="sl-dq-info">
+          <h3>Conjunto de jantar clássico</h3>
+          <p class="sl-dq-linha"><span class="sl-dq-pill">Sala de jantar</span><strong>Preço sob consulta</strong></p>
+          <p class="sl-dq-desc">Tampo claro e cadeiras de madeira estofadas</p>
+          <a class="sl-dq-btn" href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%3A%20Conjunto%20de%20jantar%20cl%C3%A1ssico." target="_blank" rel="noopener">Pedir orçamento</a>
+        </div>
+      </article>
+      <article class="sl-dq-card">
+        <img src="img/post02.jpg" alt="Mesa redonda com tampo branco" loading="lazy" style="object-position:50% 55%">
+        <button class="sl-dq-fav" type="button" aria-pressed="false" aria-label="Favoritar Mesa redonda com tampo branco"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></svg></button>
+        <div class="sl-dq-info">
+          <h3>Mesa redonda com tampo branco</h3>
+          <p class="sl-dq-linha"><span class="sl-dq-pill">Sala de jantar</span><strong>Preço sob consulta</strong></p>
+          <p class="sl-dq-desc">Base central e cadeiras em linho claro</p>
+          <a class="sl-dq-btn" href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%3A%20Mesa%20redonda%20com%20tampo%20branco." target="_blank" rel="noopener">Pedir orçamento</a>
+        </div>
+      </article>
+      <article class="sl-dq-card">
+        <img src="img/post07.jpg" alt="Mesa redonda com palhinha" loading="lazy" style="object-position:50% 60%">
+        <button class="sl-dq-fav" type="button" aria-pressed="false" aria-label="Favoritar Mesa redonda com palhinha"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></svg></button>
+        <div class="sl-dq-info">
+          <h3>Mesa redonda com palhinha</h3>
+          <p class="sl-dq-linha"><span class="sl-dq-pill">Sala de jantar</span><strong>Preço sob consulta</strong></p>
+          <p class="sl-dq-desc">Cadeiras com encosto de palhinha natural</p>
+          <a class="sl-dq-btn" href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%3A%20Mesa%20redonda%20com%20palhinha." target="_blank" rel="noopener">Pedir orçamento</a>
+        </div>
+      </article>
+      <article class="sl-dq-card">
+        <img src="img/post10.jpg" alt="Mesa com tampo de vidro" loading="lazy" style="object-position:50% 55%">
+        <button class="sl-dq-fav" type="button" aria-pressed="false" aria-label="Favoritar Mesa com tampo de vidro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></svg></button>
+        <div class="sl-dq-info">
+          <h3>Mesa com tampo de vidro</h3>
+          <p class="sl-dq-linha"><span class="sl-dq-pill">Sala de jantar</span><strong>Preço sob consulta</strong></p>
+          <p class="sl-dq-desc">Cadeiras de encosto alto em madeira</p>
+          <a class="sl-dq-btn" href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%3A%20Mesa%20com%20tampo%20de%20vidro." target="_blank" rel="noopener">Pedir orçamento</a>
+        </div>
+      </article>
+      <article class="sl-dq-card">
+        <img src="img/post09.jpg" alt="Cadeira com encosto de palhinha" loading="lazy" style="object-position:50% 50%">
+        <button class="sl-dq-fav" type="button" aria-pressed="false" aria-label="Favoritar Cadeira com encosto de palhinha"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></svg></button>
+        <div class="sl-dq-info">
+          <h3>Cadeira com encosto de palhinha</h3>
+          <p class="sl-dq-linha"><span class="sl-dq-pill">Cadeira</span><strong>Preço sob consulta</strong></p>
+          <p class="sl-dq-desc">Madeira maciça e assento estofado</p>
+          <a class="sl-dq-btn" href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%3A%20Cadeira%20com%20encosto%20de%20palhinha." target="_blank" rel="noopener">Pedir orçamento</a>
+        </div>
+      </article>
+      <article class="sl-dq-card">
+        <img src="img/post11.jpg" alt="Mesa de jogos com tabuleiro" loading="lazy" style="object-position:50% 50%">
+        <button class="sl-dq-fav" type="button" aria-pressed="false" aria-label="Favoritar Mesa de jogos com tabuleiro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></svg></button>
+        <div class="sl-dq-info">
+          <h3>Mesa de jogos com tabuleiro</h3>
+          <p class="sl-dq-linha"><span class="sl-dq-pill">Peça especial</span><strong>Preço sob consulta</strong></p>
+          <p class="sl-dq-desc">Torneada em madeira, com tampo de xadrez</p>
+          <a class="sl-dq-btn" href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%3A%20Mesa%20de%20jogos%20com%20tabuleiro." target="_blank" rel="noopener">Pedir orçamento</a>
+        </div>
+      </article>
   </div>
 </section><div class="elementor-element elementor-element-5acfb064 e-flex e-con-boxed e-con e-parent" data-id="5acfb064" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;_ha_eqh_enable&quot;:false}" style="display:none!important">
 					<div class="e-con-inner">
