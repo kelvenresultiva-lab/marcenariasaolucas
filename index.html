@@ -629,8 +629,51 @@ html body .sl-rod-rolar{top:-18px;bottom:auto}
   .sl-rod-aba{width:170px;height:36px}
   html body .sl-rod-rolar{top:-16px;bottom:auto}
 }
+</style><script>document.documentElement.classList.add('sl-js')</script><style id="sl-motion-css">
+:root{--sl-ease:cubic-bezier(.2,.7,.2,1)}
+.sl-progresso{position:fixed;inset:0 0 auto;height:3px;z-index:1001;background:linear-gradient(90deg,#c9a46a,#f3daa5,#feede0);transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
+/* entrada: sobe e aparece */
+.sl-js [data-sl-rev]{opacity:0;transform:translateY(28px);transition:opacity .9s var(--sl-ease),transform .9s var(--sl-ease);transition-delay:var(--d,0s)}
+.sl-js [data-sl-rev].sl-in{opacity:1;transform:none}
+/* fotos: cortina que abre de baixo para cima + zoom saindo */
+.sl-js [data-sl-clip]{clip-path:inset(100% 0 0 0 round var(--r,0px));transition:clip-path 1.2s var(--sl-ease);transition-delay:var(--d,0s)}
+.sl-js [data-sl-clip] img{transform:scale(1.18);transition:transform 1.8s var(--sl-ease)!important;transition-delay:var(--d,0s)!important}
+.sl-js [data-sl-clip].sl-in{clip-path:inset(0 0 0 0 round var(--r,0px))}
+.sl-js [data-sl-clip].sl-in img{transform:scale(1)}
+.sl-js [data-sl-clip].sl-in:hover img{transform:scale(1.06);transition-delay:0s!important}
+/* hero: entrada em cascata ao abrir a página */
+@keyframes sl-sobe{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.sl-hero-txt>*{animation:sl-sobe 1s var(--sl-ease) both}
+.sl-hero-txt>:nth-child(1){animation-delay:.1s}.sl-hero-txt>:nth-child(2){animation-delay:.25s}.sl-hero-txt>:nth-child(3){animation-delay:.45s}
+.sl-hero-txt>:nth-child(4){animation-delay:.6s}.sl-hero-txt>:nth-child(5){animation-delay:.75s}.sl-hero-txt>:nth-child(6){animation-delay:.9s}
+html body .sl-hero.sl-hero-noite{background-position-y:calc(50% + var(--py,0px))}
+/* CTAs: reflexo que atravessa o botão + pulso dourado no botão da hero */
+@keyframes sl-brilho{0%,55%{left:-60%}100%{left:130%}}
+@keyframes sl-pulso{0%{box-shadow:0 0 0 0 rgba(240,205,151,.55)}70%{box-shadow:0 0 0 16px rgba(240,205,151,0)}100%{box-shadow:0 0 0 0 rgba(240,205,151,0)}}
+html body .sl-cta,html body .elementor-element-9ca2f20 .elementor-button,html body .elementor-element-4cad72be .elementor-button{position:relative;overflow:hidden;isolation:isolate}
+html body .sl-cta::after,html body .elementor-element-9ca2f20 .elementor-button::after,html body .elementor-element-4cad72be .elementor-button::after{
+  content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;z-index:1;pointer-events:none;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.75),transparent);transform:skewX(-18deg);animation:sl-brilho 3.6s ease-in-out infinite}
+html body .sl-hero .sl-cta{animation:sl-pulso 2.4s ease-out 2s infinite}
+/* cards: levantam no hover */
+.sl-dif-card{transition:opacity .9s var(--sl-ease),transform .6s var(--sl-ease),box-shadow .6s var(--sl-ease)}
+html body .sl-dif-card:hover,.sl-js .sl-dif-card[data-sl-rev].sl-in:hover{transform:translateY(-6px);box-shadow:0 30px 60px -34px rgba(42,8,11,.45)}
+/* frase que acende palavra por palavra conforme rola */
+.sl-pal{opacity:.18;transition:opacity .35s}
+.sl-pal.sl-on{opacity:1}
+/* pino do mapa pulsando */
+.sl-loc-pulso{position:absolute;left:53.6%;top:57.2%;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;pointer-events:none;
+  border:2px solid rgba(255,255,255,.85);animation:sl-onda 2.2s ease-out infinite}
+@keyframes sl-onda{0%{transform:scale(.6);opacity:.9}100%{transform:scale(3.2);opacity:0}}
+@media (prefers-reduced-motion:reduce){
+  .sl-js [data-sl-rev],.sl-js [data-sl-clip]{opacity:1;transform:none;clip-path:none;transition:none}
+  .sl-js [data-sl-clip] img{transform:none}
+  .sl-hero-txt>*,html body .sl-hero .sl-cta,.sl-loc-pulso{animation:none}
+  html body .sl-cta::after,html body .elementor-element-9ca2f20 .elementor-button::after,html body .elementor-element-4cad72be .elementor-button::after{display:none}
+  .sl-pal{opacity:1}
+}
 </style></head>
-<body class="home wp-singular page-template page-template-elementor_canvas page page-id-4041 wp-embed-responsive wp-theme-hello-elementor hello-elementor-default elementor-default elementor-template-canvas elementor-kit-8 elementor-page elementor-page-4041">
+<body class="home wp-singular page-template page-template-elementor_canvas page page-id-4041 wp-embed-responsive wp-theme-hello-elementor hello-elementor-default elementor-default elementor-template-canvas elementor-kit-8 elementor-page elementor-page-4041"><div class="sl-progresso" aria-hidden="true"></div>
 <header class="sl-header" id="sl-header">
   <div class="sl-header-in">
     <a class="sl-header-logo" href="#inicio" aria-label="Marcenaria São Lucas - início"><img src="img/logo/logo-nome-marcenaria-cima.svg" alt="Marcenaria São Lucas" width="381" height="92"></a>
@@ -1368,7 +1411,7 @@ body{padding-top:84px!important}
     <img src="assets/faiol.com/wp-content/uploads/2025/10/Frame-45-3.webp" alt="Mapa de Contagem/MG com a localização da Marcenaria São Lucas" width="1012" height="897" loading="lazy">
     <svg class="sl-loc-linhas" viewBox="0 0 1012 897" aria-hidden="true"><path d="M495 95Q610 294 542 513"></path><circle cx="495" cy="95" r="5"></circle><path d="M690 205Q548 326 542 513"></path><circle cx="690" cy="205" r="5"></circle><path d="M880 285Q761 473 542 513"></path><circle cx="880" cy="285" r="5"></circle><path d="M975 430Q740 376 542 513"></path><circle cx="975" cy="430" r="5"></circle><path d="M985 575Q750 641 542 513"></path><circle cx="985" cy="575" r="5"></circle><path d="M905 715Q768 534 542 513"></path><circle cx="905" cy="715" r="5"></circle><path d="M770 805Q592 709 542 513"></path><circle cx="770" cy="805" r="5"></circle><path d="M560 850Q625 678 542 513"></path><circle cx="560" cy="850" r="5"></circle><path d="M340 835Q370 630 542 513"></path><circle cx="340" cy="835" r="5"></circle><path d="M190 715Q410 691 542 513"></path><circle cx="190" cy="715" r="5"></circle><path d="M55 525Q296 412 542 513"></path><circle cx="55" cy="525" r="5"></circle><path d="M175 420Q338 547 542 513"></path><circle cx="175" cy="420" r="5"></circle><path d="M330 270Q489 345 542 513"></path><circle cx="330" cy="270" r="5"></circle><path d="M585 255Q507 375 542 513"></path><circle cx="585" cy="255" r="5"></circle><path d="M810 620Q652 625 542 513"></path><circle cx="810" cy="620" r="5"></circle><path d="M300 585Q437 602 542 513"></path><circle cx="300" cy="585" r="5"></circle></svg>
     <div class="sl-loc-etiq"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z" fill="none" stroke="currentColor" stroke-width="1.6"></path><circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.6"></circle></svg><span>Aníbal Macedo, 730<br>Arcádia, Contagem/MG</span></div>
-  </div>
+  <span class="sl-loc-pulso" aria-hidden="true"></span></div>
 </div>
 					</div>
 				</div>
@@ -1667,4 +1710,56 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
 
 
 <script src="saolucas.js"></script>
-</body></html><!-- This website is like a Rocket, isn't it? Performance optimized by WP Rocket. Learn more: https://wp-rocket.me - Debug: cached@1796060402 -->
+<script id="sl-motion-js">
+(() => {
+  const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const marca = (sel, attr, passo = .09) => document.querySelectorAll(sel).forEach(el => {
+    if (el.closest('.elementor-invisible') || el.hasAttribute('data-sl-rev') || el.hasAttribute('data-sl-clip')) return;
+    const irmaos = [...el.parentElement.children].filter(c => c.matches(sel));
+    el.setAttribute(attr, '');
+    el.style.setProperty('--d', (Math.min(irmaos.indexOf(el), 6) * passo).toFixed(2) + 's');
+  });
+  marca('.sl-amb-topo > *, .sl-dq-topo > *, .sl-dif-topo > *, .sl-dif-destaque, .sl-dif-card, .sl-loc-txt > *, .sl-loc-mapa, .sl-rod-in > *', 'data-sl-rev');
+  marca('[data-id="7c6c04db"] .e-n-accordion-item', 'data-sl-rev', .07);
+  marca('.sl-amb-card, .sl-dq-card', 'data-sl-clip', .12);
+  document.querySelectorAll('[data-sl-clip]').forEach(el => el.style.setProperty('--r', getComputedStyle(el).borderTopLeftRadius));
+  const alvos = document.querySelectorAll('[data-sl-rev], [data-sl-clip]');
+  if (calmo || !('IntersectionObserver' in window)) alvos.forEach(el => el.classList.add('sl-in'));
+  else {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('sl-in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -10% 0px' });
+    alvos.forEach(el => io.observe(el));
+  }
+  const frase = document.querySelector('.sl-dif-desc');
+  let palavras = [];
+  if (frase && !calmo) {
+    const quebra = no => [...no.childNodes].forEach(n => {
+      if (n.nodeType === 3) {
+        const f = document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach(p => {
+          if (!p) return;
+          if (/^\s+$/.test(p)) f.append(p);
+          else { const s = document.createElement('span'); s.className = 'sl-pal'; s.textContent = p; f.append(s); }
+        });
+        n.replaceWith(f);
+      } else if (n.nodeType === 1) quebra(n);
+    });
+    quebra(frase);
+    palavras = [...frase.querySelectorAll('.sl-pal')];
+  }
+  const avanco = (el, ini = .9, fim = .45) => { const r = el.getBoundingClientRect(), h = innerHeight; return Math.min(1, Math.max(0, (h * ini - r.top) / (h * (ini - fim) + r.height))); };
+  const barra = document.querySelector('.sl-progresso'), hero = document.querySelector('.sl-hero');
+  let pedido = false;
+  const aoRolar = () => {
+    pedido = false;
+    const doc = document.documentElement;
+    barra.style.transform = 'scaleX(' + (scrollY / (doc.scrollHeight - innerHeight) || 0) + ')';
+    if (calmo) return;
+    if (hero && scrollY < innerHeight * 1.2) hero.style.setProperty('--py', (scrollY * .25).toFixed(1) + 'px');
+    if (palavras.length) { const n = Math.round(avanco(frase) * palavras.length); palavras.forEach((p, i) => p.classList.toggle('sl-on', i < n)); }
+  };
+  const agenda = () => { if (!pedido) { pedido = true; requestAnimationFrame(aoRolar); } };
+  addEventListener('scroll', agenda, { passive: true });
+  addEventListener('resize', agenda);
+  aoRolar();
+})();
+</script></body></html><!-- This website is like a Rocket, isn't it? Performance optimized by WP Rocket. Learn more: https://wp-rocket.me - Debug: cached@1796060402 -->
