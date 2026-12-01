@@ -411,6 +411,37 @@ html body .sl-amb{margin-top:-2px;position:relative;z-index:3}
   .sl-hero-rolar svg{width:14px;height:14px}
 }
 </style>
+<style id="sl-rod-css">
+.sl-rod{font-family:Montserrat,sans-serif;color:rgba(255,255,255,.72);
+  background:radial-gradient(ellipse 50% 70% at 0% 0%,rgba(122,26,32,.4),transparent 70%),#1c0507;padding:72px 4vw 0}
+.sl-rod-in{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.5fr 1fr 1fr 1.3fr;gap:48px;padding-bottom:56px}
+.sl-rod-marca img{width:190px;height:auto;display:block;margin-bottom:20px}
+.sl-rod-marca p{margin:0 0 22px;font-size:14px;line-height:1.7;max-width:320px}
+.sl-rod-marca strong{color:#e2c08f;font-weight:600}
+.sl-rod-redes{display:flex;gap:10px}
+.sl-rod-redes a{width:40px;height:40px;border-radius:50%;border:1px solid rgba(226,192,143,.4);color:#e2c08f;display:flex;align-items:center;justify-content:center;transition:background .2s,color .2s}
+.sl-rod-redes a:hover{background:#e2c08f;color:#2a080b}
+.sl-rod-redes svg{width:18px;height:18px}
+.sl-rod h3{margin:6px 0 20px;font-family:"Royal Castle",sans-serif;font-weight:400;font-size:18px;letter-spacing:.04em;text-transform:uppercase;color:#fff}
+.sl-rod ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:11px}
+.sl-rod-col a{color:rgba(255,255,255,.72);text-decoration:none;font-size:14px;line-height:1.5;transition:color .2s}
+.sl-rod-col a:hover{color:#e2c08f}
+.sl-rod-contato li{display:flex;align-items:flex-start;gap:10px}
+.sl-rod-contato svg{width:16px;height:16px;flex-shrink:0;margin-top:2px;color:#e2c08f}
+.sl-rod-base{max-width:1180px;margin:0 auto;border-top:1px solid rgba(255,255,255,.1);padding:22px 0 26px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.sl-rod-base p{margin:0;font-size:12.5px;color:rgba(255,255,255,.5)}
+.sl-rod-topo{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;color:#e2c08f;text-decoration:none}
+.sl-rod-topo svg{width:15px;height:15px}
+/* texto interno do Elementor ("desktop"/"mobile") que deve ficar invisível */
+.elementor-screen-only{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;margin:-1px!important;padding:0!important;border:0!important}
+@media (max-width:1024px){.sl-rod-in{grid-template-columns:1fr 1fr;gap:40px}}
+@media (max-width:767px){
+  .sl-rod{padding:56px 22px 0}
+  .sl-rod-in{grid-template-columns:1fr 1fr;gap:34px 20px;padding-bottom:40px}
+  .sl-rod-marca,.sl-rod-contato{grid-column:1 / -1}
+  .sl-rod-base{flex-direction:column;align-items:flex-start;gap:12px}
+}
+</style>
 </head>
 <body class="home wp-singular page-template page-template-elementor_canvas page page-id-4041 wp-embed-responsive wp-theme-hello-elementor hello-elementor-default elementor-default elementor-template-canvas elementor-kit-8 elementor-page elementor-page-4041">
 <header class="sl-header" id="sl-header">
@@ -1267,45 +1298,42 @@ body{padding-top:84px!important}
 						</div>
 					</div>
 				</div>
-		<div class="elementor-element elementor-element-2ff4ef67 e-con-full e-flex e-con e-parent" data-id="2ff4ef67" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;_ha_eqh_enable&quot;:false}">
-		<div class="elementor-element elementor-element-129b1bc5 e-con-full e-flex e-con e-child" data-id="129b1bc5" data-element_type="container" data-e-type="container" data-settings="{&quot;_ha_eqh_enable&quot;:false}">
-				<div class="elementor-element elementor-element-46678153 elementor-align-start elementor-widget__width-initial elementor-tablet-align-center elementor-icon-list--layout-traditional elementor-list-item-link-full_width ha-has-bg-overlay elementor-widget elementor-widget-icon-list" data-id="46678153" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
-							<ul class="elementor-icon-list-items">
-							<li class="elementor-icon-list-item">
-											<span class="elementor-icon-list-icon">
-							<svg xmlns="http://www.w3.org/2000/svg" width="64" height="40" viewBox="0 0 64 40" fill="none"><rect width="64" height="40" rx="8" fill="url(#paint0_linear_222_233)"></rect><g clip-path="url(#clip0_222_233)"><path d="M33.001 25C33.001 25.552 32.553 26 32.001 26C31.449 26 31.001 25.552 31.001 25C31.001 24.448 31.449 24 32.001 24C32.553 24 33.001 24.448 33.001 25ZM33.06 12.137C31.821 11.817 30.543 12.071 29.554 12.836C28.568 13.6 28.001 14.753 28.001 16C28.001 16.276 28.225 16.5 28.501 16.5C28.777 16.5 29.001 16.276 29.001 16C29.001 15.064 29.426 14.199 30.166 13.626C30.908 13.053 31.87 12.861 32.81 13.105C33.817 13.365 34.636 14.185 34.897 15.193C35.273 16.651 34.6 18.103 33.26 18.723C32.407 19.118 31.501 20.225 31.501 21.499C31.501 21.775 31.725 21.999 32.001 21.999C32.277 21.999 32.501 21.775 32.501 21.499C32.501 20.682 33.113 19.893 33.68 19.631C35.465 18.804 36.364 16.876 35.866 14.943C35.515 13.589 34.415 12.488 33.06 12.137ZM44.001 11.5V24.5C44.001 26.43 42.431 28 40.501 28H36.969L32.984 31.295C32.709 31.54 32.358 31.663 32.006 31.663C31.65 31.663 31.29 31.537 31.005 31.283L27.107 28H23.502C21.572 28 20.002 26.43 20.002 24.5V11.5C20.001 9.57 21.571 8 23.501 8H40.501C42.431 8 44.001 9.57 44.001 11.5ZM43.001 11.5C43.001 10.121 41.88 9 40.501 9H23.501C22.122 9 21.001 10.121 21.001 11.5V24.5C21.001 25.879 22.122 27 23.501 27H27.289C27.407 27 27.521 27.042 27.611 27.117L31.659 30.526C31.858 30.705 32.144 30.703 32.333 30.535L36.471 27.114C36.561 27.041 36.673 27 36.789 27H40.501C41.88 27 43.001 25.879 43.001 24.5V11.5Z" fill="#001D2E"></path></g><defs><linearGradient id="paint0_linear_222_233" x1="0" y1="20" x2="64" y2="20" gradientUnits="userSpaceOnUse"><stop stop-color="#DBB059"></stop><stop offset="1" stop-color="#E9D1B4"></stop></linearGradient><clipPath id="clip0_222_233"><rect width="24" height="24" fill="white" transform="translate(20 8)"></rect></clipPath></defs></svg>						</span>
-										<span class="elementor-icon-list-text">Não fique com dúvidas</span>
-									</li>
-						</ul>
-						</div>
-				<div class="elementor-element elementor-element-686203af elementor-widget__width-initial elementor-invisible elementor-widget elementor-widget-heading" data-id="686203af" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeInLeft&quot;}" data-widget_type="heading.default">
-					<h2 class="elementor-heading-title elementor-size-default">Ainda tem dúvidas de que a <span class="degrade">Marcenaria São Lucas </span>é a melhor escolha?</h2>				</div>
-				<div class="elementor-element elementor-element-32c65cb elementor-widget__width-initial elementor-invisible elementor-widget elementor-widget-text-editor" data-id="32c65cb" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeIn&quot;}" data-widget_type="text-editor.default"><p>Clique no botão abaixo e fale agora com um de nossos consultores. Tire suas dúvidas e receba um atendimento personalizado para a sua casa.</p></div>
-				<div class="elementor-element elementor-element-20d4eb94 elementor-align-left elementor-widget elementor-widget-button" data-id="20d4eb94" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
-										<a class="elementor-button elementor-size-sm" role="button" href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener">
-						<span class="elementor-button-content-wrapper">
-						<span class="elementor-button-icon">
-				<svg xmlns="http://www.w3.org/2000/svg" width="49" height="49" viewBox="0 0 49 49" fill="none"><circle cx="24.5" cy="24.5" r="24.5" fill="#F7F7F7"></circle><path d="M29.6339 18.5207L21.245 18.5207L21.245 19.778L29.4552 19.7789L18.1327 31.1014L19.0219 31.9907L30.3462 20.6664L30.3453 28.8784L31.6027 28.8784L31.6036 20.4903C31.6036 19.9639 31.3981 19.4686 31.0264 19.0969C30.6547 18.7252 30.1595 18.5198 29.6348 18.5216L29.6339 18.5207Z" fill="#090F15"></path></svg>			</span>
-									<span class="elementor-button-text">Falar no WhatsApp</span>
-					</span>
-					</a>
-								</div>
-				</div>
-		<div class="elementor-element elementor-element-5725ea7f e-con-full e-flex e-con e-child" data-id="5725ea7f" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;_ha_eqh_enable&quot;:false}">
-				<div class="elementor-element elementor-element-6ec10b3f elementor-widget-tablet__width-initial elementor-widget elementor-widget-image" data-id="6ec10b3f" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
-															<img loading="lazy" decoding="async" width="1808" height="1610" src="assets/faiol.com/wp-content/uploads/2026/01/Rectangle-409301.webp" class="attachment-full size-full wp-image-5360" alt="" sizes="auto, (max-width: 1808px) 100vw, 1808px">															</div>
-				</div>
-				</div>
-		<div class="elementor-element elementor-element-8294e5 e-flex e-con-boxed e-con e-parent" data-id="8294e5" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;_ha_eqh_enable&quot;:false}">
-					<div class="e-con-inner">
-				<div class="elementor-element elementor-element-202016a8 elementor-widget-mobile__width-initial elementor-widget elementor-widget-text-editor" data-id="202016a8" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default"><p>Copyright © 2026 Marcenaria São Lucas. Todos os direitos reservados.</p></div>
-					</div>
-				</div>
-		<div class="elementor-element elementor-element-e9c07e3 e-flex e-con-boxed e-con e-parent" data-id="e9c07e3" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;_ha_eqh_enable&quot;:false}">
-					<div class="e-con-inner">
-				
-					</div>
-				</div>
+		
+		
+<footer class="sl-rod" aria-label="Rodapé">
+  <div class="sl-rod-in">
+    <div class="sl-rod-marca">
+      <img src="img/logo/logo-nome-fundo-vermelho.svg" alt="Marcenaria São Lucas" width="455" height="124" loading="lazy">
+      <p>Indústria e comércio de móveis de alto padrão em Contagem/MG. Há <strong>25 anos</strong> levando qualidade, tradição e exclusividade para a sua casa.</p>
+      <div class="sl-rod-redes">
+        <a href="https://www.instagram.com/marcenariasaolucas/" target="_blank" rel="noopener" aria-label="Instagram da Marcenaria São Lucas"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"></rect><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"></circle><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"></circle></svg></a>
+        <a href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="WhatsApp da Marcenaria São Lucas"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"></path></svg></a>
+      </div>
+    </div>
+    <nav class="sl-rod-col" aria-label="Navegue pelo site">
+      <h3>Navegue</h3>
+      <ul><li><a href="#inicio">Início</a></li><li><a href="#ambientes">Ambientes</a></li><li><a href="#destaques">Móveis em destaque</a></li><li><a href="#diferenciais">Diferenciais</a></li><li><a href="#orcamento">Orçamento</a></li><li><a href="#depoimentos">Depoimentos</a></li><li><a href="#localizacao">Localização</a></li><li><a href="#duvidas">Dúvidas frequentes</a></li></ul>
+    </nav>
+    <div class="sl-rod-col">
+      <h3>Nossos móveis</h3>
+      <ul><li><a href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20ver%20op%C3%A7%C3%B5es%20de%20salas%20de%20jantar." target="_blank" rel="noopener">Salas de jantar</a></li><li><a href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20ver%20op%C3%A7%C3%B5es%20de%20mesas." target="_blank" rel="noopener">Mesas</a></li><li><a href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20ver%20op%C3%A7%C3%B5es%20de%20cadeiras." target="_blank" rel="noopener">Cadeiras</a></li><li><a href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20ver%20op%C3%A7%C3%B5es%20de%20camas." target="_blank" rel="noopener">Camas</a></li><li><a href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20ver%20op%C3%A7%C3%B5es%20de%20sof%C3%A1s." target="_blank" rel="noopener">Sofás</a></li><li><a href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20ver%20op%C3%A7%C3%B5es%20de%20poltronas." target="_blank" rel="noopener">Poltronas</a></li></ul>
+    </div>
+    <div class="sl-rod-col sl-rod-contato">
+      <h3>Fale com a gente</h3>
+      <ul>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"></path></svg><a href="https://www.google.com/maps/place/Marcenaria+S%C3%A3o+Lucas/@-19.9117553,-44.0782951,17z/data=!3m1!4b1!4m6!3m5!1s0xa695c2a949ed67:0x647cec535ab4c46b!8m2!3d-19.9117553!4d-44.0782951!16s%2Fg%2F11s78f795j" target="_blank" rel="noopener">Aníbal Macedo, 730 – Arcádia<br>Contagem/MG – CEP 32041-370</a></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"></path></svg><a href="tel:+553133967138">(31) 3396-7138</a></li>
+        <li><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"></path></svg><a href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener">(31) 99781-5050</a></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"></rect><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"></circle><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"></circle></svg><a href="https://www.instagram.com/marcenariasaolucas/" target="_blank" rel="noopener">@marcenariasaolucas</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="sl-rod-base">
+    <p>© 2026 Marcenaria São Lucas. Todos os direitos reservados.</p>
+    <a href="#inicio" class="sl-rod-topo">Voltar ao topo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+  </div>
+</footer>
+		
 				</div>
 		<script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/hello-elementor/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
