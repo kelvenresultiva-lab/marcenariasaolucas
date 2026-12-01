@@ -344,6 +344,7 @@ html body .elementor-element.elementor-element-4536a33c{margin-top:0!important}
 .sl-hero.sl-hero-noite::before{background:linear-gradient(180deg,rgba(38,6,8,.9) 0%,rgba(38,6,8,.78) 40%,rgba(38,6,8,.25) 62%,rgba(38,6,8,0) 76%)}
 .sl-hero-noite .sl-hero-in{justify-content:center;padding:150px 4vw 120px}
 .sl-hero-noite .sl-hero-txt{max-width:860px;margin:0 auto;text-align:center;display:flex;flex-direction:column;align-items:center}
+.sl-hero-noite .sl-br-mob{display:none}
 .sl-hero-noite .sl-hero-olho{display:inline-flex;align-items:center;gap:10px;margin:0 0 22px;font-size:12.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#e2c08f}
 .sl-hero-noite .sl-hero-olho i{width:5px;height:5px;background:#e2c08f;transform:rotate(45deg)}
 .sl-hero-noite h1{font-size:clamp(30px,3.4vw,52px);max-width:840px}
@@ -355,6 +356,14 @@ html body .elementor-element.elementor-element-4536a33c{margin-top:0!important}
   .sl-hero.sl-hero-noite::before{background:linear-gradient(180deg,rgba(38,6,8,.75) 0%,rgba(38,6,8,.5) 45%,rgba(38,6,8,0) 62%)}
   .sl-hero-noite .sl-hero-in{padding:108px 22px 96px}
   .sl-hero-noite .sl-olho-local{display:none}
+  .sl-hero-noite .sl-br-mob{display:inline}
+  /* harmonia no celular: 4 linhas fixas, espaçamentos iguais e botões da mesma largura */
+  html body .sl-hero-noite h1{font-size:min(25px,6.5vw);line-height:1.2;letter-spacing:.01em}
+  html body .sl-hero-noite .sl-hero-olho{margin-bottom:18px}
+  html body .sl-hero-noite .sl-hero-linha{width:150px;margin:20px auto}
+  html body .sl-hero-noite .sl-hero-sub{max-width:310px;font-size:14.5px;line-height:1.6;text-wrap:balance;color:rgba(255,255,255,.85)}
+  html body .sl-hero-noite .sl-hero-btns{flex-direction:column;align-items:center;gap:12px;margin-top:26px}
+  html body .sl-hero-noite .sl-hbtn{width:250px;justify-content:center;padding:14px 20px}
   .sl-hero-noite .sl-hero-olho{font-size:11.5px;letter-spacing:.14em;margin-bottom:16px;flex-wrap:wrap;justify-content:center}
   .sl-hero-noite h1{font-size:clamp(25px,7vw,30px)}
   .sl-hero-noite .sl-hero-linha{margin:18px auto}
@@ -439,7 +448,7 @@ body{padding-top:84px!important}
   <div class="sl-hero-in">
     <div class="sl-hero-txt">
       <p class="sl-hero-olho"><span class="sl-olho-local">Fábrica e showroom em Contagem/MG</span><i class="sl-olho-local" aria-hidden="true"></i> há 25 anos</p>
-      <h1>Móveis de alto padrão com <span>qualidade</span>, tradição e <span>exclusividade</span></h1>
+      <h1>Móveis de alto <br class="sl-br-mob">padrão com <span>qualidade</span>, <br class="sl-br-mob">tradição e <br class="sl-br-mob"><span>exclusividade</span></h1>
       <div class="sl-hero-linha" aria-hidden="true"><i></i></div>
       <p class="sl-hero-sub">Da nossa fábrica direto para a sua casa: salas de jantar, mesas, camas, sofás e poltronas com <strong>acabamento impecável</strong> e <strong>preço justo</strong>.</p>
       <div class="sl-hero-btns">
