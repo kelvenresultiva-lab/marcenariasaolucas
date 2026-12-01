@@ -123,7 +123,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
   width:100%!important;max-width:none!important;background:#f9f6f3!important;
   position:relative;overflow:hidden;min-height:min(88vh,52vw);justify-content:flex-start!important;padding:0!important}
 .sl-hero-fundo{position:absolute;top:0;right:0;bottom:0;width:64%;z-index:0;pointer-events:none;
-  background:url("img/hero-mesa.webp") 30% center/cover no-repeat;
+  background:url("img/hero-sala-jantar.webp") 72% center/cover no-repeat;
   -webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.55) 22%,#000 45%);
           mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.55) 22%,#000 45%)}
 .elementor-element.elementor-element-1d2abbb4 > .elementor-element{position:relative;z-index:1}
@@ -140,11 +140,55 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 /* tablet/celular: a foto fica no alto, esmaecendo para o creme onde começa o texto */
 @media (max-width:1024px){
   .elementor-element.elementor-element-1d2abbb4{min-height:0}
-  .sl-hero-fundo{width:100%;bottom:auto;height:max(400px,min(78vw,520px));background:linear-gradient(180deg,rgba(249,246,243,.92) 0,rgba(249,246,243,0) 110px),url("img/hero-mesa.webp") 62% center/cover no-repeat;
+  .sl-hero-fundo{width:100%;bottom:auto;height:max(400px,min(78vw,520px));background:linear-gradient(180deg,rgba(249,246,243,.92) 0,rgba(249,246,243,0) 110px),url("img/hero-sala-jantar.webp") 68% center/cover no-repeat;
     -webkit-mask-image:linear-gradient(180deg,#000 42%,transparent 78%);
             mask-image:linear-gradient(180deg,#000 42%,transparent 78%)}
   .elementor-element.elementor-element-618f448f{min-height:max(300px,min(62vw,420px));justify-content:flex-start}
   .elementor-element.elementor-element-1e0a8afb{padding:0 22px 44px!important}
+}
+</style>
+<style id="sl-hero-tela-cheia">
+/* o cabeçalho fica transparente por cima da foto e ganha o fundo vinho ao rolar */
+html body{padding-top:0!important}
+.sl-header:not(.sl-rolou):not(:has(.sl-nav.sl-aberto)){background:linear-gradient(180deg,rgba(18,4,6,.6) 0%,rgba(18,4,6,0) 100%);border-bottom-color:transparent}
+.sl-hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;overflow:hidden;color:#fff;
+  background:#1a0507 url("img/hero-sala-jantar.webp") 62% center/cover no-repeat}
+.sl-hero::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(90deg,rgba(18,4,6,.88) 0%,rgba(18,4,6,.66) 34%,rgba(18,4,6,.18) 66%,rgba(18,4,6,0) 100%),
+             linear-gradient(0deg,rgba(18,4,6,.55) 0%,rgba(18,4,6,0) 32%)}
+.sl-hero-in{position:relative;z-index:1;width:100%;max-width:1320px;margin:0 auto;padding:130px 4vw 120px;
+  display:flex;align-items:center;justify-content:space-between;gap:48px}
+.sl-hero-txt{max-width:640px}
+.sl-hero h1{margin:0;font-family:"Royal Castle",Georgia,serif;font-weight:400;text-transform:uppercase;color:#fff;
+  font-size:clamp(34px,4.1vw,60px);line-height:1.1;letter-spacing:.01em;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.sl-hero h1 span{color:#e2c08f}
+.sl-hero-linha{position:relative;width:190px;height:1px;margin:28px 0;background:linear-gradient(90deg,rgba(255,255,255,.75),rgba(255,255,255,.15))}
+.sl-hero-linha i{position:absolute;left:50%;top:50%;width:9px;height:9px;background:#c9a46a;transform:translate(-50%,-50%) rotate(45deg)}
+.sl-hero p{margin:0;max-width:540px;font-family:Montserrat,sans-serif;font-size:17px;line-height:1.65;color:rgba(255,255,255,.88)}
+.sl-hero p strong{color:#fff;font-weight:700}
+.sl-hero-btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.sl-hbtn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;text-decoration:none;
+  font-family:Montserrat,sans-serif;font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;transition:transform .2s,background .2s,color .2s,box-shadow .2s}
+.sl-hbtn svg{width:19px;height:19px;flex-shrink:0}
+.sl-hbtn-cheio{background:linear-gradient(180deg,#8e1f27,#6a141a);color:#fff;box-shadow:0 10px 26px rgba(70,10,14,.45);border:1px solid rgba(226,192,143,.35)}
+.sl-hbtn-cheio:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(70,10,14,.55)}
+.sl-hbtn-contorno{color:#fff;border:1.5px solid rgba(255,255,255,.85);background:rgba(255,255,255,.04)}
+.sl-hbtn-contorno:hover{background:#fff;color:#4f1015}
+.sl-selo{width:230px;height:auto;flex-shrink:0;color:#fff;align-self:flex-end;margin:0 2vw -10px 0;filter:drop-shadow(0 4px 18px rgba(0,0,0,.35))}
+@media (max-width:1024px){
+  .sl-selo{width:170px}
+  .sl-hero-in{padding:120px 5vw 110px}
+}
+@media (max-width:767px){
+  .sl-hero{align-items:flex-end;background-position:64% center}
+  .sl-hero::before{background:linear-gradient(180deg,rgba(18,4,6,.45) 0%,rgba(18,4,6,.35) 28%,rgba(18,4,6,.82) 58%,rgba(18,4,6,.94) 100%)}
+  .sl-hero-in{flex-direction:column;align-items:stretch;gap:0;padding:110px 22px 96px}
+  .sl-hero h1{font-size:clamp(30px,8.6vw,38px)}
+  .sl-hero-linha{margin:22px 0}
+  .sl-hero p{font-size:15.5px}
+  .sl-hero-btns{flex-direction:column;align-items:stretch;margin-top:28px}
+  .sl-hbtn{justify-content:center}
+  .sl-selo{order:-1;align-self:flex-start;width:104px;margin:0 0 22px}
 }
 </style>
 <style id="sl-escolha-vinho">.elementor-element.elementor-element-621dcdd:not(.elementor-motion-effects-element-type-background), .elementor-element.elementor-element-621dcdd > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-image:linear-gradient(180deg,#2a080b 0%,#4f1015 100%)!important;background-color:#2a080b!important}</style><style id="sl-form-vinho">.elementor-element.elementor-element-5ef8ee9:not(.elementor-motion-effects-element-type-background){background-color:#2a080b!important;background-image:linear-gradient(180deg,#2a080b 0%,#4f1015 100%)!important}.elementor-element-5ef8ee9 [type=submit],.elementor-element-5ef8ee9 button{color:#2a080b!important}</style><style id="sl-contagem-vinho">.elementor-element.elementor-element-648d144f:not(.elementor-motion-effects-element-type-background){background-color:transparent!important;background-image:linear-gradient(180deg,rgba(42,8,11,.92) 0%,rgba(79,16,21,.92) 100%)!important}.elementor-element-648d144f a[href^="tel:"]{color:#e2c08f;text-decoration:none;font-weight:600}.elementor-element-648d144f a[href^="tel:"]:hover{text-decoration:underline}</style><style id="sl-sem-logos">/* sem a faixa de logos, sobrava um vão entre os ambientes e o "Compromisso" */.elementor-element-4536a33c{margin-top:-45px}@media (max-width:767px){.elementor-element-4536a33c{margin-top:-60px}}</style></head>
@@ -218,7 +262,36 @@ body{padding-top:84px!important}
 
 <!-- End Google Tag Manager (noscript) -->
 		<div data-elementor-type="wp-page" data-elementor-id="4041" class="elementor elementor-4041" data-elementor-settings="{&quot;ha_cmc_init_switcher&quot;:&quot;no&quot;}" data-elementor-post-type="page">
-				<main class="elementor-element elementor-element-71ee35da e-flex e-con-boxed e-con e-parent" data-id="71ee35da" data-element_type="container" data-e-type="container" id="inicio" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;_ha_eqh_enable&quot;:false}">
+				
+<section class="sl-hero" id="inicio" aria-label="Apresentação">
+  <div class="sl-hero-in">
+    <div class="sl-hero-txt">
+      <h1>Móveis de alto padrão com <span>qualidade</span>, tradição e <span>exclusividade</span></h1>
+      <div class="sl-hero-linha" aria-hidden="true"><i></i></div>
+      <p><strong>Fabricação própria</strong> e um <strong>showroom</strong> com salas de jantar, mesas, cadeiras, camas, sofás e poltronas. Há <strong>25 anos</strong> levando <strong>acabamento impecável</strong> e <strong>preço justo</strong> para a sua casa.</p>
+      <div class="sl-hero-btns">
+        <a class="sl-hbtn sl-hbtn-cheio" href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener">Falar no WhatsApp <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"></path></svg></a>
+        <a class="sl-hbtn sl-hbtn-contorno" href="#ambientes">Ver ambientes <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9 6l6 6-6 6"></path></svg></a>
+      </div>
+    </div>
+    <svg class="sl-selo" viewBox="0 0 240 240" role="img" aria-label="25 anos de tradição - Marcenaria São Lucas">
+    <defs>
+      <path id="sl-selo-cima" d="M38 120a82 82 0 0 1 164 0"></path>
+      <path id="sl-selo-baixo" d="M30 120a90 90 0 0 0 180 0"></path>
+    </defs>
+    <circle cx="120" cy="120" r="114" fill="none" stroke="currentColor" stroke-width="2"></circle>
+    <circle cx="120" cy="120" r="104" fill="none" stroke="currentColor" stroke-width=".8" opacity=".7"></circle>
+    <circle cx="120" cy="120" r="66" fill="none" stroke="currentColor" stroke-width=".8" opacity=".7"></circle>
+    <text font-family="Montserrat,sans-serif" font-size="12.5" font-weight="600" letter-spacing="3.2" fill="currentColor"><textPath href="#sl-selo-cima" startOffset="50%" text-anchor="middle">MARCENARIA SÃO LUCAS</textPath></text>
+    <text font-family="Montserrat,sans-serif" font-size="12.5" font-weight="600" letter-spacing="3.2" fill="currentColor"><textPath href="#sl-selo-baixo" startOffset="50%" text-anchor="middle">CONTAGEM • MG</textPath></text>
+    <text x="120" y="88" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="9" letter-spacing="2.5" fill="#e2c08f">HÁ MAIS DE</text>
+    <text x="120" y="138" text-anchor="middle" font-family="'Royal Castle',Georgia,serif" font-size="54" fill="currentColor">25</text>
+    <text x="120" y="160" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="10" font-weight="600" letter-spacing="2.6" fill="currentColor">ANOS DE</text>
+    <text x="120" y="174" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="10" font-weight="600" letter-spacing="2.6" fill="currentColor">TRADIÇÃO</text>
+    <circle cx="26" cy="120" r="3" fill="#e2c08f"></circle><circle cx="214" cy="120" r="3" fill="#e2c08f"></circle>
+  </svg>
+  </div>
+</section><main class="elementor-element elementor-element-71ee35da e-flex e-con-boxed e-con e-parent" data-id="71ee35da" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;_ha_eqh_enable&quot;:false}" style="display:none!important">
 					<div class="e-con-inner">
 		<div class="elementor-element elementor-element-1d2abbb4 e-con-full e-flex e-con e-child" data-id="1d2abbb4" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;_ha_eqh_enable&quot;:false}"><div class="sl-hero-fundo" aria-hidden="true"></div>
 		<div class="elementor-element elementor-element-1e0a8afb e-con-full e-flex e-con e-child" data-id="1e0a8afb" data-element_type="container" data-e-type="container" data-settings="{&quot;_ha_eqh_enable&quot;:false}">
