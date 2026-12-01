@@ -482,6 +482,27 @@ html body .elementor-element.elementor-element-7c6c04db:not(.elementor-motion-ef
 </style><style id="sl-dep-cinza">
 html body .elementor-element.elementor-element-3855ae2f:not(.elementor-motion-effects-element-type-background){background-color:#f2f2f2!important}
 html body .elementor-element.elementor-element-42f5b9a8:not(.elementor-motion-effects-element-type-background){background-color:#fff!important;background-image:none!important}
+</style><style id="sl-dif-base-css">
+html body .sl-dif{position:relative}
+.sl-dif-base{position:absolute;left:0;right:0;bottom:-1px;z-index:2;height:34px;display:flex;pointer-events:none}
+.sl-db-lado{flex:1;background:#f2f2f2}
+.sl-db-esq{border-top-left-radius:32px}
+.sl-db-dir{border-top-right-radius:32px}
+.sl-db-meio{position:relative;z-index:1;flex:0 0 170px;width:170px;height:100%;fill:#f2f2f2;display:block;overflow:visible}
+.sl-db-rolar{position:absolute;z-index:3;left:50%;bottom:16px;transform:translateX(-50%);width:28px;height:50px;border:1.5px solid #c9a46a;border-radius:999px;background:#fff;
+  display:flex;align-items:center;justify-content:center;color:#b58a4c;text-decoration:none;transition:background .25s,color .25s}
+.sl-db-rolar svg{width:16px;height:16px;transition:transform .25s}
+.sl-db-rolar:hover{background:#c9a46a;color:#2a080b}
+.sl-db-rolar:hover svg{transform:translateY(2px)}
+.sl-db-rolar:focus-visible{outline:2px solid #e2c08f;outline-offset:3px}
+@media (max-width:767px){
+  .sl-dif-base{height:26px}
+  .sl-db-esq{border-top-left-radius:22px}
+  .sl-db-dir{border-top-right-radius:22px}
+  .sl-db-meio{flex-basis:130px;width:130px}
+  .sl-db-rolar{width:24px;height:40px;bottom:12px}
+  .sl-db-rolar svg{width:14px;height:14px}
+}
 </style></head>
 <body class="home wp-singular page-template page-template-elementor_canvas page page-id-4041 wp-embed-responsive wp-theme-hello-elementor hello-elementor-default elementor-default elementor-template-canvas elementor-kit-8 elementor-page elementor-page-4041">
 <header class="sl-header" id="sl-header">
@@ -984,7 +1005,13 @@ body{padding-top:84px!important}
       </li>
     </ul>
   </div>
-</section><div class="elementor-element elementor-element-621dcdd e-flex e-con-boxed e-con e-parent" data-id="621dcdd" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;gradient&quot;,&quot;_ha_eqh_enable&quot;:false}" style="display:none!important">
+
+  <div class="sl-dif-base" aria-hidden="true">
+    <span class="sl-db-lado sl-db-esq"></span>
+    <svg class="sl-db-meio" viewBox="0 0 170 70" preserveAspectRatio="none"><path d="M-6 0H0C40 0 50 4 62 22C74 42 78 52 85 52C92 52 96 42 108 22C120 4 130 0 170 0H176V72H-6Z"></path></svg>
+    <span class="sl-db-lado sl-db-dir"></span>
+  </div>
+  <a class="sl-db-rolar" href="#por-que-escolher" aria-label="Rolar para a próxima seção"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v12M7 13l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></a></section><div class="elementor-element elementor-element-621dcdd e-flex e-con-boxed e-con e-parent" data-id="621dcdd" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;gradient&quot;,&quot;_ha_eqh_enable&quot;:false}" style="display:none!important">
 					<div class="e-con-inner">
 				<div class="elementor-element elementor-element-7c87a8ba elementor-align-center elementor-widget__width-initial elementor-icon-list--layout-traditional elementor-list-item-link-full_width ha-has-bg-overlay elementor-widget elementor-widget-icon-list" data-id="7c87a8ba" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
 							<ul class="elementor-icon-list-items">
