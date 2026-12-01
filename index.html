@@ -195,7 +195,51 @@ html body .sl-header:has(.sl-nav.sl-aberto){background:#3a0a0e}
   .sl-selo{order:-1;align-self:flex-start;width:104px;margin:0 0 22px}
 }
 </style>
-<style id="sl-escolha-vinho">.elementor-element.elementor-element-621dcdd:not(.elementor-motion-effects-element-type-background), .elementor-element.elementor-element-621dcdd > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-image:linear-gradient(180deg,#2a080b 0%,#4f1015 100%)!important;background-color:#2a080b!important}</style><style id="sl-form-vinho">.elementor-element.elementor-element-5ef8ee9:not(.elementor-motion-effects-element-type-background){background-color:#2a080b!important;background-image:linear-gradient(180deg,#2a080b 0%,#4f1015 100%)!important}.elementor-element-5ef8ee9 [type=submit],.elementor-element-5ef8ee9 button{color:#2a080b!important}</style><style id="sl-contagem-vinho">.elementor-element.elementor-element-648d144f:not(.elementor-motion-effects-element-type-background){background-color:transparent!important;background-image:linear-gradient(180deg,rgba(42,8,11,.92) 0%,rgba(79,16,21,.92) 100%)!important}.elementor-element-648d144f a[href^="tel:"]{color:#e2c08f;text-decoration:none;font-weight:600}.elementor-element-648d144f a[href^="tel:"]:hover{text-decoration:underline}</style><style id="sl-sem-logos">/* sem a faixa de logos, sobrava um vão entre os ambientes e o "Compromisso" */.elementor-element-4536a33c{margin-top:-45px}@media (max-width:767px){.elementor-element-4536a33c{margin-top:-60px}}</style></head>
+<style id="sl-escolha-vinho">.elementor-element.elementor-element-621dcdd:not(.elementor-motion-effects-element-type-background), .elementor-element.elementor-element-621dcdd > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-image:linear-gradient(180deg,#2a080b 0%,#4f1015 100%)!important;background-color:#2a080b!important}</style><style id="sl-form-vinho">.elementor-element.elementor-element-5ef8ee9:not(.elementor-motion-effects-element-type-background){background-color:#2a080b!important;background-image:linear-gradient(180deg,#2a080b 0%,#4f1015 100%)!important}.elementor-element-5ef8ee9 [type=submit],.elementor-element-5ef8ee9 button{color:#2a080b!important}</style><style id="sl-contagem-vinho">.elementor-element.elementor-element-648d144f:not(.elementor-motion-effects-element-type-background){background-color:transparent!important;background-image:linear-gradient(180deg,rgba(42,8,11,.92) 0%,rgba(79,16,21,.92) 100%)!important}.elementor-element-648d144f a[href^="tel:"]{color:#e2c08f;text-decoration:none;font-weight:600}.elementor-element-648d144f a[href^="tel:"]:hover{text-decoration:underline}</style><style id="sl-sem-logos">/* sem a faixa de logos, sobrava um vão entre os ambientes e o "Compromisso" */.elementor-element-4536a33c{margin-top:-45px}@media (max-width:767px){.elementor-element-4536a33c{margin-top:-60px}}</style><style id="sl-amb-css">
+.sl-amb{background:#f4f2ef;padding:120px 0 40px;font-family:Montserrat,sans-serif}
+.sl-amb-in{max-width:1180px;margin:0 auto;padding:0 4vw}
+.sl-amb-topo{display:flex;align-items:flex-end;justify-content:space-between;gap:48px;margin-bottom:40px}
+.sl-amb-olho{display:flex;align-items:center;gap:8px;margin:0 0 14px;font-size:13px;font-weight:500;color:#3a0a0e;letter-spacing:.02em}
+.sl-amb-olho svg{width:16px;height:16px;color:#6a141a}
+.sl-amb h2{margin:0;font-family:"Royal Castle",Georgia,serif;font-weight:400;text-transform:none;color:#2a080b;
+  font-size:clamp(32px,3.6vw,52px);line-height:1.08;letter-spacing:-.005em}
+.sl-amb h2 em{font-family:Georgia,"Times New Roman",serif;font-style:italic;color:#9a7444;font-weight:400}
+.sl-amb-desc{max-width:340px;margin:0 0 6px;font-size:14.5px;line-height:1.6;color:#6b5f5a}
+.sl-amb-grade{display:grid;grid-template-columns:1.12fr 1fr 1fr;grid-template-rows:240px 240px;gap:14px}
+.sl-amb-alto{grid-column:1;grid-row:1 / span 2}
+.sl-amb-largo{grid-column:2 / span 2;grid-row:1}
+.sl-amb-card{position:relative;display:block;overflow:hidden;border-radius:22px;background:#d9d2cb;text-decoration:none;isolation:isolate}
+.sl-amb-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.sl-amb-card::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,5,7,.28),rgba(20,5,7,0) 40%);pointer-events:none}
+.sl-amb-card:hover img{transform:scale(1.05)}
+.sl-amb-seta{position:absolute;top:14px;right:14px;z-index:1;width:34px;height:34px;border-radius:50%;background:#fff;color:#3a0a0e;
+  display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.12);transition:background .25s,color .25s}
+.sl-amb-seta svg{width:15px;height:15px}
+.sl-amb-card:hover .sl-amb-seta{background:#6a141a;color:#fff}
+.sl-amb-rotulo{position:absolute;left:14px;bottom:14px;z-index:1;padding:8px 14px;border-radius:999px;background:#fff;color:#2a080b;
+  font-size:13px;font-weight:600;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+.sl-amb-card:focus-visible{outline:3px solid #c9a46a;outline-offset:3px}
+@media (max-width:1024px){
+  .sl-amb{padding:110px 0 30px}
+  .sl-amb-grade{grid-template-rows:200px 200px}
+}
+@media (max-width:767px){
+  .sl-amb{padding:100px 0 24px}
+  .sl-amb-in{padding:0 18px}
+  .sl-amb-topo{flex-direction:column;align-items:flex-start;gap:16px;margin-bottom:26px}
+  .sl-amb-desc{max-width:none;margin:0}
+  .sl-amb-grade{grid-template-columns:1fr 1fr;grid-template-rows:330px 200px 190px;gap:10px}
+  .sl-amb-alto{grid-column:1 / span 2;grid-row:1}
+  .sl-amb-largo{grid-column:1 / span 2;grid-row:2}
+  .sl-amb-a{grid-column:1;grid-row:3}
+  .sl-amb-b{grid-column:2;grid-row:3}
+  .sl-amb-card{border-radius:18px}
+  .sl-amb-rotulo{font-size:12px;padding:7px 12px;left:10px;bottom:10px}
+}
+/* a seção seguinte tinha sido puxada para cima por causa da faixa de logos; com o mosaico não precisa */
+html body .elementor-element.elementor-element-4536a33c{margin-top:0!important}
+</style>
+</head>
 <body class="home wp-singular page-template page-template-elementor_canvas page page-id-4041 wp-embed-responsive wp-theme-hello-elementor hello-elementor-default elementor-default elementor-template-canvas elementor-kit-8 elementor-page elementor-page-4041">
 <header class="sl-header" id="sl-header">
   <div class="sl-header-in">
@@ -364,7 +408,40 @@ body{padding-top:84px!important}
 @media (prefers-reduced-motion:reduce){.sl-fx-trilha{animation:none}}
 </style>
 
-		<div class="elementor-element elementor-element-5acfb064 e-flex e-con-boxed e-con e-parent" data-id="5acfb064" data-element_type="container" data-e-type="container" id="ambientes" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;_ha_eqh_enable&quot;:false}">
+		
+<section class="sl-amb" id="ambientes" aria-labelledby="sl-amb-titulo">
+  <div class="sl-amb-in">
+    <div class="sl-amb-topo">
+      <div>
+        <p class="sl-amb-olho"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3h3v14h11v3H5z" opacity=".35"></path><path fill="currentColor" d="M9 3h3v11h7v3H9z"></path></svg>Nossos ambientes</p>
+        <h2 id="sl-amb-titulo">Encontre o móvel que <em>combina</em> com você.</h2>
+      </div>
+      <p class="sl-amb-desc">De salas de jantar a quartos e estofados, nosso showroom reúne peças de fabricação própria para cada ambiente da sua casa.</p>
+    </div>
+    <div class="sl-amb-grade">
+      <a class="sl-amb-card sl-amb-alto" href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20ver%20op%C3%A7%C3%B5es%20de%20salas%20de%20jantar." target="_blank" rel="noopener" aria-label="Salas de jantar - falar no WhatsApp">
+      <img src="img/post05.jpg" alt="Mesa de madeira maciça com cadeiras estofadas" loading="lazy" style="object-position:50% 60%">
+      <span class="sl-amb-seta"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"></path></svg></span>
+      <span class="sl-amb-rotulo">Salas de jantar</span>
+    </a>
+      <a class="sl-amb-card sl-amb-largo" href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20ver%20op%C3%A7%C3%B5es%20de%20nosso%20showroom." target="_blank" rel="noopener" aria-label="Nosso showroom - falar no WhatsApp">
+      <img src="img/post03.jpg" alt="Showroom da Marcenaria São Lucas em Contagem" loading="lazy" style="object-position:50% 40%">
+      <span class="sl-amb-seta"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"></path></svg></span>
+      <span class="sl-amb-rotulo">Nosso showroom</span>
+    </a>
+      <a class="sl-amb-card sl-amb-a" href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20ver%20op%C3%A7%C3%B5es%20de%20quartos." target="_blank" rel="noopener" aria-label="Quartos - falar no WhatsApp">
+      <img src="img/post04.jpg" alt="Cama de casal em madeira com cabeceira iluminada" loading="lazy" style="object-position:50% 55%">
+      <span class="sl-amb-seta"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"></path></svg></span>
+      <span class="sl-amb-rotulo">Quartos</span>
+    </a>
+      <a class="sl-amb-card sl-amb-b" href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20ver%20op%C3%A7%C3%B5es%20de%20sof%C3%A1s%20e%20poltronas." target="_blank" rel="noopener" aria-label="Sofás e poltronas - falar no WhatsApp">
+      <img src="img/post06.jpg" alt="Sofá estofado com almofadas" loading="lazy" style="object-position:50% 50%">
+      <span class="sl-amb-seta"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"></path></svg></span>
+      <span class="sl-amb-rotulo">Sofás e poltronas</span>
+    </a>
+    </div>
+  </div>
+</section><div class="elementor-element elementor-element-5acfb064 e-flex e-con-boxed e-con e-parent" data-id="5acfb064" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;_ha_eqh_enable&quot;:false}" style="display:none!important">
 					<div class="e-con-inner">
 				<div class="elementor-element elementor-element-19912cbb elementor-view-default elementor-widget elementor-widget-icon" data-id="19912cbb" data-element_type="widget" data-e-type="widget" data-widget_type="icon.default">
 							<div class="elementor-icon-wrapper">
