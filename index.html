@@ -274,6 +274,23 @@ html body .elementor-element.elementor-element-4536a33c{margin-top:0!important}
 .sl-dq-btn{display:block;text-align:center;padding:14px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.12);
   -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:#fff;text-decoration:none;font-size:15px;font-weight:600;transition:background .2s,color .2s}
 .sl-dq-btn:hover{background:#fff;color:#2a080b}
+/* (01/12) card mais limpo: sem coração, sem descrição e sem linha de preço; tipo pequeno + nome + botão redondo */
+html body .sl-dq-card::after{background:linear-gradient(0deg,rgba(18,4,6,.82) 0%,rgba(18,4,6,.35) 26%,rgba(18,4,6,0) 46%)}
+html body .sl-dq-info{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;padding:22px 22px 24px}
+.sl-dq-txt{min-width:0}
+.sl-dq-tipo{margin:0 0 6px;font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#e2c08f}
+html body .sl-dq-info h3{margin:0;font-size:19px;font-weight:600;line-height:1.25}
+html body .sl-dq-btn{flex:0 0 46px;width:46px;height:46px;padding:0;display:flex;align-items:center;justify-content:center;border-radius:50%;border:0;
+  background:#fff;color:#2a080b;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+html body .sl-dq-btn svg{width:19px;height:19px;transition:transform .25s}
+html body .sl-dq-btn:hover{background:#c9a46a;color:#2a080b}
+html body .sl-dq-btn:hover svg{transform:translate(2px,-2px)}
+html body .sl-dq-btn:focus-visible{outline:2px solid #e2c08f;outline-offset:3px}
+@media (max-width:767px){
+  html body .sl-dq-info{padding:18px 18px 20px}
+  html body .sl-dq-info h3{font-size:17px}
+  html body .sl-dq-btn{flex-basis:42px;width:42px;height:42px}
+}
 @media (max-width:767px){
   .sl-dq{padding:50px 0 64px}
   .sl-dq-topo{flex-direction:column;align-items:flex-start;gap:20px;padding:0 18px;margin-bottom:26px}
@@ -703,72 +720,72 @@ body{padding-top:84px!important}
   <div class="sl-dq-trilha" tabindex="0" aria-label="Móveis em destaque (role para os lados)">
       <article class="sl-dq-card">
         <img src="img/post05.jpg" alt="Mesa orgânica de madeira maciça" loading="lazy" style="object-position:50% 60%">
-        <button class="sl-dq-fav" type="button" aria-pressed="false" aria-label="Favoritar Mesa orgânica de madeira maciça"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></svg></button>
         <div class="sl-dq-info">
-          <h3>Mesa orgânica de madeira maciça</h3>
-          <p class="sl-dq-linha"><span class="sl-dq-pill">Sala de jantar</span><strong>Preço sob consulta</strong></p>
-          <p class="sl-dq-desc">Tampo com borda natural e cadeiras estofadas</p>
-          <a class="sl-dq-btn" href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%3A%20Mesa%20org%C3%A2nica%20de%20madeira%20maci%C3%A7a." target="_blank" rel="noopener">Pedir orçamento</a>
+          <div class="sl-dq-txt">
+            <p class="sl-dq-tipo">Sala de jantar</p>
+            <h3>Mesa orgânica de madeira maciça</h3>
+          </div>
+          <a class="sl-dq-btn" href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%3A%20Mesa%20org%C3%A2nica%20de%20madeira%20maci%C3%A7a." target="_blank" rel="noopener" aria-label="Pedir orçamento: Mesa orgânica de madeira maciça"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
         </div>
       </article>
       <article class="sl-dq-card">
         <img src="img/post01.jpg" alt="Conjunto de jantar clássico" loading="lazy" style="object-position:50% 55%">
-        <button class="sl-dq-fav" type="button" aria-pressed="false" aria-label="Favoritar Conjunto de jantar clássico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></svg></button>
         <div class="sl-dq-info">
-          <h3>Conjunto de jantar clássico</h3>
-          <p class="sl-dq-linha"><span class="sl-dq-pill">Sala de jantar</span><strong>Preço sob consulta</strong></p>
-          <p class="sl-dq-desc">Tampo claro e cadeiras de madeira estofadas</p>
-          <a class="sl-dq-btn" href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%3A%20Conjunto%20de%20jantar%20cl%C3%A1ssico." target="_blank" rel="noopener">Pedir orçamento</a>
+          <div class="sl-dq-txt">
+            <p class="sl-dq-tipo">Sala de jantar</p>
+            <h3>Conjunto de jantar clássico</h3>
+          </div>
+          <a class="sl-dq-btn" href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%3A%20Conjunto%20de%20jantar%20cl%C3%A1ssico." target="_blank" rel="noopener" aria-label="Pedir orçamento: Conjunto de jantar clássico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
         </div>
       </article>
       <article class="sl-dq-card">
         <img src="img/post02.jpg" alt="Mesa redonda com tampo branco" loading="lazy" style="object-position:50% 55%">
-        <button class="sl-dq-fav" type="button" aria-pressed="false" aria-label="Favoritar Mesa redonda com tampo branco"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></svg></button>
         <div class="sl-dq-info">
-          <h3>Mesa redonda com tampo branco</h3>
-          <p class="sl-dq-linha"><span class="sl-dq-pill">Sala de jantar</span><strong>Preço sob consulta</strong></p>
-          <p class="sl-dq-desc">Base central e cadeiras em linho claro</p>
-          <a class="sl-dq-btn" href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%3A%20Mesa%20redonda%20com%20tampo%20branco." target="_blank" rel="noopener">Pedir orçamento</a>
+          <div class="sl-dq-txt">
+            <p class="sl-dq-tipo">Sala de jantar</p>
+            <h3>Mesa redonda com tampo branco</h3>
+          </div>
+          <a class="sl-dq-btn" href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%3A%20Mesa%20redonda%20com%20tampo%20branco." target="_blank" rel="noopener" aria-label="Pedir orçamento: Mesa redonda com tampo branco"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
         </div>
       </article>
       <article class="sl-dq-card">
         <img src="img/post07.jpg" alt="Mesa redonda com palhinha" loading="lazy" style="object-position:50% 60%">
-        <button class="sl-dq-fav" type="button" aria-pressed="false" aria-label="Favoritar Mesa redonda com palhinha"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></svg></button>
         <div class="sl-dq-info">
-          <h3>Mesa redonda com palhinha</h3>
-          <p class="sl-dq-linha"><span class="sl-dq-pill">Sala de jantar</span><strong>Preço sob consulta</strong></p>
-          <p class="sl-dq-desc">Cadeiras com encosto de palhinha natural</p>
-          <a class="sl-dq-btn" href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%3A%20Mesa%20redonda%20com%20palhinha." target="_blank" rel="noopener">Pedir orçamento</a>
+          <div class="sl-dq-txt">
+            <p class="sl-dq-tipo">Sala de jantar</p>
+            <h3>Mesa redonda com palhinha</h3>
+          </div>
+          <a class="sl-dq-btn" href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%3A%20Mesa%20redonda%20com%20palhinha." target="_blank" rel="noopener" aria-label="Pedir orçamento: Mesa redonda com palhinha"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
         </div>
       </article>
       <article class="sl-dq-card">
         <img src="img/post10.jpg" alt="Mesa com tampo de vidro" loading="lazy" style="object-position:50% 55%">
-        <button class="sl-dq-fav" type="button" aria-pressed="false" aria-label="Favoritar Mesa com tampo de vidro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></svg></button>
         <div class="sl-dq-info">
-          <h3>Mesa com tampo de vidro</h3>
-          <p class="sl-dq-linha"><span class="sl-dq-pill">Sala de jantar</span><strong>Preço sob consulta</strong></p>
-          <p class="sl-dq-desc">Cadeiras de encosto alto em madeira</p>
-          <a class="sl-dq-btn" href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%3A%20Mesa%20com%20tampo%20de%20vidro." target="_blank" rel="noopener">Pedir orçamento</a>
+          <div class="sl-dq-txt">
+            <p class="sl-dq-tipo">Sala de jantar</p>
+            <h3>Mesa com tampo de vidro</h3>
+          </div>
+          <a class="sl-dq-btn" href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%3A%20Mesa%20com%20tampo%20de%20vidro." target="_blank" rel="noopener" aria-label="Pedir orçamento: Mesa com tampo de vidro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
         </div>
       </article>
       <article class="sl-dq-card">
         <img src="img/post09.jpg" alt="Cadeira com encosto de palhinha" loading="lazy" style="object-position:50% 50%">
-        <button class="sl-dq-fav" type="button" aria-pressed="false" aria-label="Favoritar Cadeira com encosto de palhinha"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></svg></button>
         <div class="sl-dq-info">
-          <h3>Cadeira com encosto de palhinha</h3>
-          <p class="sl-dq-linha"><span class="sl-dq-pill">Cadeira</span><strong>Preço sob consulta</strong></p>
-          <p class="sl-dq-desc">Madeira maciça e assento estofado</p>
-          <a class="sl-dq-btn" href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%3A%20Cadeira%20com%20encosto%20de%20palhinha." target="_blank" rel="noopener">Pedir orçamento</a>
+          <div class="sl-dq-txt">
+            <p class="sl-dq-tipo">Cadeira</p>
+            <h3>Cadeira com encosto de palhinha</h3>
+          </div>
+          <a class="sl-dq-btn" href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%3A%20Cadeira%20com%20encosto%20de%20palhinha." target="_blank" rel="noopener" aria-label="Pedir orçamento: Cadeira com encosto de palhinha"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
         </div>
       </article>
       <article class="sl-dq-card">
         <img src="img/post11.jpg" alt="Mesa de jogos com tabuleiro" loading="lazy" style="object-position:50% 50%">
-        <button class="sl-dq-fav" type="button" aria-pressed="false" aria-label="Favoritar Mesa de jogos com tabuleiro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></svg></button>
         <div class="sl-dq-info">
-          <h3>Mesa de jogos com tabuleiro</h3>
-          <p class="sl-dq-linha"><span class="sl-dq-pill">Peça especial</span><strong>Preço sob consulta</strong></p>
-          <p class="sl-dq-desc">Torneada em madeira, com tampo de xadrez</p>
-          <a class="sl-dq-btn" href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%3A%20Mesa%20de%20jogos%20com%20tabuleiro." target="_blank" rel="noopener">Pedir orçamento</a>
+          <div class="sl-dq-txt">
+            <p class="sl-dq-tipo">Peça especial</p>
+            <h3>Mesa de jogos com tabuleiro</h3>
+          </div>
+          <a class="sl-dq-btn" href="https://wa.me/5531997815050?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%3A%20Mesa%20de%20jogos%20com%20tabuleiro." target="_blank" rel="noopener" aria-label="Pedir orçamento: Mesa de jogos com tabuleiro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
         </div>
       </article>
   </div>
