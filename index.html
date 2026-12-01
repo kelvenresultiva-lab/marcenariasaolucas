@@ -388,6 +388,29 @@ html body .elementor-element.elementor-element-4536a33c{margin-top:0!important}
   html body .sl-hero-noite .sl-hero-btns{justify-content:flex-start}
 }
 </style>
+<style id="sl-hero-base-css">
+.sl-hero-base{position:absolute;left:0;right:0;bottom:-1px;z-index:2;height:70px;display:flex;pointer-events:none}
+.sl-hb-lado{flex:1;background:#f4f2ef}
+.sl-hb-esq{border-top-left-radius:40px}
+.sl-hb-dir{border-top-right-radius:40px}
+.sl-hb-meio{position:relative;z-index:1;flex:0 0 170px;width:170px;height:100%;fill:#f4f2ef;display:block;overflow:visible}
+/* sem emenda entre o hero e a seção de baixo */
+html body .sl-amb{margin-top:-2px;position:relative;z-index:3}
+.sl-hero-rolar{position:absolute;z-index:3;left:50%;bottom:41px;transform:translateX(-50%);width:30px;height:54px;border:1.5px solid #c9a46a;border-radius:999px;
+  display:flex;align-items:center;justify-content:center;color:#c9a46a;text-decoration:none;transition:background .25s,color .25s}
+.sl-hero-rolar svg{width:16px;height:16px;transition:transform .25s}
+.sl-hero-rolar:hover{background:#c9a46a;color:#2a080b}
+.sl-hero-rolar:hover svg{transform:translateY(2px)}
+.sl-hero-rolar:focus-visible{outline:2px solid #e2c08f;outline-offset:3px}
+@media (max-width:767px){
+  .sl-hero-base{height:52px}
+  .sl-hb-esq{border-top-left-radius:26px}
+  .sl-hb-dir{border-top-right-radius:26px}
+  .sl-hb-meio{flex-basis:130px;width:130px}
+  .sl-hero-rolar{width:26px;height:44px;bottom:30px}
+  .sl-hero-rolar svg{width:14px;height:14px}
+}
+</style>
 </head>
 <body class="home wp-singular page-template page-template-elementor_canvas page page-id-4041 wp-embed-responsive wp-theme-hello-elementor hello-elementor-default elementor-default elementor-template-canvas elementor-kit-8 elementor-page elementor-page-4041">
 <header class="sl-header" id="sl-header">
@@ -474,7 +497,13 @@ body{padding-top:84px!important}
     
   </div>
 
-  <svg class="sl-hero-onda" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 80V66H960C1060 66 1092 18 1196 16H1440V80Z"></path></svg></section><main class="elementor-element elementor-element-71ee35da e-flex e-con-boxed e-con e-parent" data-id="71ee35da" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;_ha_eqh_enable&quot;:false}" style="display:none!important">
+  
+  <div class="sl-hero-base" aria-hidden="true">
+    <span class="sl-hb-lado sl-hb-esq"></span>
+    <svg class="sl-hb-meio" viewBox="0 0 170 70" preserveAspectRatio="none"><path d="M-6 0H0C40 0 50 4 62 22C74 42 78 52 85 52C92 52 96 42 108 22C120 4 130 0 170 0H176V72H-6Z"></path></svg>
+    <span class="sl-hb-lado sl-hb-dir"></span>
+  </div>
+  <a class="sl-hero-rolar" href="#ambientes" aria-label="Rolar para os ambientes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v12M7 13l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></a></section><main class="elementor-element elementor-element-71ee35da e-flex e-con-boxed e-con e-parent" data-id="71ee35da" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;_ha_eqh_enable&quot;:false}" style="display:none!important">
 					<div class="e-con-inner">
 		<div class="elementor-element elementor-element-1d2abbb4 e-con-full e-flex e-con e-child" data-id="1d2abbb4" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;_ha_eqh_enable&quot;:false}"><div class="sl-hero-fundo" aria-hidden="true"></div>
 		<div class="elementor-element elementor-element-1e0a8afb e-con-full e-flex e-con e-child" data-id="1e0a8afb" data-element_type="container" data-e-type="container" data-settings="{&quot;_ha_eqh_enable&quot;:false}">
